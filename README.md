@@ -1,5 +1,7 @@
 # zero-trust-api-gateway
 
+[![CI](https://github.com/mueezahmed455/zero-trust-api-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/zero-trust-api-gateway/actions/workflows/ci.yml)
+
 Zero-dependency Node.js v24 native TypeScript implementation of a zero-trust API request verification pipeline using only `node:crypto`, `node:test`, and `node:assert/strict`.
 
 ## Scope
